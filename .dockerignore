@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+DESIGN.md
+Challenge.pdf
+Problem_Statement.md
+*.md
+!README.md
